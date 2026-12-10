@@ -34,9 +34,13 @@ To study the mode characteristics of fiber optic cable and observe the lower ord
 
 # Observation and Calculation
 <img width="442" height="136" alt="image" src="https://github.com/user-attachments/assets/3d0b54ac-b870-412c-9344-ef34bda44f69" />
+<img width="1040" height="568" alt="WhatsApp Image 2026-12-10 at 7 06 57 AM" src="https://github.com/user-attachments/assets/5a3fda4f-d9ac-46c6-8156-bad925438635" />
+
 
 
 ---
 
 # Result
 
+
+The optical fiber supports **four Linearly Polarized (LP) modes** for the given system parameters.
